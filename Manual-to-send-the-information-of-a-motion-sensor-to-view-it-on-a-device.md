@@ -53,44 +53,44 @@ Note: You must have the app on your phone installed and logged in, for the notif
 9. From the trigger options that notifications suggests. Choose **Send a notification from the IFTTT app**.
 ![10](https://github.com/AnoukPNL/KittyFresh/assets/112867115/fd4060ee-b288-4727-96e0-afff66f4bf77)
 
-
 10. Now notifications will ask you to write a message, that you will see when you get a notification.
 For example, I choose the message: Motion Detected.
 ![11](https://github.com/AnoukPNL/KittyFresh/assets/112867115/7429fe0d-2661-46fe-837f-4179b61976ae)
 
-
 11. Now you will see a **Continue** button on the bottom. Click on it.
-img
+![12](https://github.com/AnoukPNL/KittyFresh/assets/112867115/8aa4892e-6a8e-4227-a503-9f71762c40df)
 
 12. It will give you a dubble check. If it is correct, click on **Finish**.
-img
+![13](https://github.com/AnoukPNL/KittyFresh/assets/112867115/efc1b748-1633-4c26-8877-6a7db20fda0d)
 
 13. Congrats! You have now created an applet succesfully!
-img
+![14](https://github.com/AnoukPNL/KittyFresh/assets/112867115/67320eb4-1811-4c76-81db-b326dd7162d0)
+
 
 ## Secure the HTTP GET request URL
 ### Step 1: Webhooks
 1. Go to you profile icon and click in the dropdown on **My services**.
-img
+![15](https://github.com/AnoukPNL/KittyFresh/assets/112867115/78dd4407-14ec-424d-bc64-52d45f98a1fc)
 
 2. Scroll to the bottom and click on **Webhooks**.
-img
+![16](https://github.com/AnoukPNL/KittyFresh/assets/112867115/13cf7247-3f9a-49cf-9b7d-5ead30d51b23)
 
-3. If correct you will see this screen.
-img
-Click on the **Documentation** button.
-img
+3. Click on the **Documentation** button.
+![17](https://github.com/AnoukPNL/KittyFresh/assets/112867115/2718febc-d0ee-4758-803d-1e9925fb2239)
+
 
 4. You will now see a screen displayin your key and trigger. 
 Note: Your key is secret! Don't share this with anyone!
-img
+![18](https://github.com/AnoukPNL/KittyFresh/assets/112867115/9cbe1bc9-aadc-419a-a62d-97a86f68af8a)
 Change the {event} in the event name you created in step 2, number 6.
 In my case it was: IoT_Motion_Sensor <br>
 Change the {event} of the second part: To trigger an Event wuth 3 JSON values.
-img 
+![19](https://github.com/AnoukPNL/KittyFresh/assets/112867115/df16ca10-c8bc-41c7-a70b-c77822df868e)
 
-5. Click on the **Test it** button under the text, to check whether your applet is working.
-img - img
+
+5. Click on the **Test it** button under the text, to check whether your applet is working. If it is working, you will see this notification on your phone.
+![20](https://github.com/AnoukPNL/KittyFresh/assets/112867115/d4c28f9d-9eb1-4cab-956f-2d8190535cdc)
+
 
 ## Preparing and connecting
 ### Code
@@ -155,6 +155,7 @@ void loop()
 1. Plug your ESP8266 board in your computer or laptop.
 
 2. Select the correct port: /dev/cu.SLAB_USBtoUART
+![21 port](https://github.com/AnoukPNL/KittyFresh/assets/112867115/5a30e09d-d938-4735-a158-1d889ad9b17e)
 
 3. Connect the wires on the board with the sensor, following:
 Red is in _Vin_ and _VCC_.<br>
@@ -166,7 +167,7 @@ Green is in _GND_ and _GND_. <br>
 1. Upload the code.
 
 2. You may get this code error:
-img
+![e2](https://github.com/AnoukPNL/KittyFresh/assets/112867115/04725da5-0cf4-4cae-b2ca-698571ad54c9)
 This is for if forgot to put the API link, which you have gotten earlier from IFTTT, to put in your code. Like this:
 img
 Go to Errors 2 for the whole trying process.
@@ -181,7 +182,9 @@ Yellow is in _D5_ and _Echo_.<br>
 Green is in _GND_ and _GND_. <br>
 img - img
 
-2. I tried to put the link like how it stands in the IFTTT, in the code, but I got the same error about de API and WiFi.
+2. I got this error:
+![e2](https://github.com/AnoukPNL/KittyFresh/assets/112867115/dbf5e375-ecfb-4e77-aebf-2d4630755e06)
+I tried to put the link like how it stands in the IFTTT, in the code, but I got the same error about de API and WiFi.
 The change in Trigger Events from IFTTT website doesn't make any difference.
 
 ## Sources
