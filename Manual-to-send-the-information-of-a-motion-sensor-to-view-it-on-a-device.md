@@ -90,11 +90,78 @@ img
 5. Click on the **Test it** button under the text, to check whether your applet is working.
 img - img
 
-## Uploading and testing
+## Preparing and connecting
 ### Code
 1. Copy this code
 
+```
+#include <ESP8266WiFi.h>
+#include <ESP8266HTTPClient.h>
+ 
+const char* ssid = "****"; //Your WiFI ssid
+const char* password = "****"; //Your WiFi password
+boolean PIRstate ; //variable to store PIR state
+boolean lastPIRstate = HIGH;
+int PIR = 4; //PIR connected to GPIO 4, NodeMCU pin D2
+ 
+void setup () {
+ 
+  WiFi.begin(ssid, password);
+  Serial.begin(9600);
+ 
+  while (WiFi.status() != WL_CONNECTED)
+  {
+    delay(1000);
+  }
+ 
+  pinMode(PIR, INPUT); //digitalWrite(PIR, LOW);
+ 
+  pinMode(LED_BUILTIN, OUTPUT);
+ 
+  delay(30000);
+ 
+}
+ 
+void loop()
+{
+ 
+  PIRstate = digitalRead(PIR);  //HIGH when motion detected, else LOW
+ 
+  if (PIRstate != lastPIRstate)  //Checking if there is any motion
+  {
+    Serial.println("Motion Detected");
+    digitalWrite(LED_BUILTIN, LOW);
+    delay(100);
+    digitalWrite(LED_BUILTIN, HIGH);
+    if (WiFi.status() == WL_CONNECTED)  //Check WiFi connection status
+    {
+      HTTPClient http;  //Declare an object of class HTTPClient
+ 
+      http.begin("Request link obtained from IFTTT");  //Specify request destination
+      http.GET();   //Send the request
+      http.end();   //Close connection
+ 
+    }
+    lastPIRstate = PIRstate;
+  }
+}
+```
 
+2. Change your WiFi ssid and WiFi password.
+
+### Connect the sensor
+1. Plug your ESP8266 board in your computer or laptop.
+
+2. Select the correct port: /dev/cu.SLAB_USBtoUART
+
+3. Connect the wires on the board with the sensor, following:
+Red is in _Vin_ and _VCC_.<br>
+Orange is in _D6_ and _Trig_.<br>
+Yellow is in _D5_ and _Echo_.<br>
+Green is in _GND_ and _GND_. <br>
+
+## Uploading and testing
+1. Upload the code.
 
 
 
