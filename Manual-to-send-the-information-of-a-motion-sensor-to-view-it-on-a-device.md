@@ -168,7 +168,7 @@ Green is in _GND_ and _GND_. <br>
 1. Upload the code.
 
 2. You may get this code error:
-![e2](https://github.com/AnoukPNL/KittyFresh/assets/112867115/04725da5-0cf4-4cae-b2ca-698571ad54c9)
+![e2](https://github.com/AnoukPNL/KittyFresh/assets/112867115/04725da5-0cf4-4cae-b2ca-698571ad54c9)<br>
 This is for if forgot to put the API link, which you have gotten earlier from IFTTT, to put in your code. Like this:
 img
 Go to Errors 2 for the whole trying process.
@@ -184,7 +184,7 @@ Green is in _GND_ and _GND_. <br>
 img - img
 
 2. I got this error:
-![e2](https://github.com/AnoukPNL/KittyFresh/assets/112867115/dbf5e375-ecfb-4e77-aebf-2d4630755e06)
+![e2](https://github.com/AnoukPNL/KittyFresh/assets/112867115/dbf5e375-ecfb-4e77-aebf-2d4630755e06)<br>
 I tried to put the link like how it stands in the IFTTT, in the code, but I got the same error about de API and WiFi.
 The change in Trigger Events from IFTTT website doesn't make any difference.
 
