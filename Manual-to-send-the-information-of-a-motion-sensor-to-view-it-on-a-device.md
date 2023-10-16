@@ -191,3 +191,5 @@ The change in Trigger Events from IFTTT website doesn't make any difference.
 ## Sources
 * https://randomnerdtutorials.com/esp8266-nodemcu-hc-sr04-ultrasonic-arduino/
 * https://diyusthad.com/2020/05/iot-motion-sensor-nodemcu-esp8266-pir.html
+* https://techatronic.com/pir-sensor-working-with-nodemcu-nodemcu-tutorial/#:~:text=esp8266%20motion%20sensor%20Circuit%20Diagram,-Connection%20diagram&text=Connect%20three%20jumper%20wires%20to,1%20pin%20of%20the%20nodemcu.
+* https://www.youtube.com/watch?v=duoTV5rM7Zc&ab_channel=DIYUSTHAD
