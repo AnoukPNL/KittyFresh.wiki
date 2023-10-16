@@ -19,51 +19,53 @@ Download as well the app of IFTTT.
 
 ### Step 2: Create the IFTTT
 1. Now you have an account, go to the **Create** button next to the menu on the top.
-img
+![02](https://github.com/AnoukPNL/KittyFresh/assets/112867115/40129b38-4c6f-4d75-9c3b-12247194a25c)
 
-2. If correct you see this screen:
-img
 
-3. Here you click first on the **If This add** button.
+2. If correct you see this screen, here you click first on the **If This add** button.
+![03](https://github.com/AnoukPNL/KittyFresh/assets/112867115/abb7a2bd-a273-4ed3-931b-c11de93fbff4)
 
-4. Now you search in the searchbar for **webhooks**. If you found it, you can click on the icon.
-img
+3. Now you search in the searchbar for **webhooks**. If you found it, you can click on the icon.
+![04](https://github.com/AnoukPNL/KittyFresh/assets/112867115/0f758047-858e-404e-bb28-f3f54f56d99b)
 
-5. From the trigger options that webhooks suggests. Choose **Receive a web request**.
-img
-And press on connect
-img
+4. From the trigger options that webhooks suggests. Choose **Receive a web request**.
+![05](https://github.com/AnoukPNL/KittyFresh/assets/112867115/14564ce5-528a-44af-81db-9947a8c63577)
+And press on connect.
+![06](https://github.com/AnoukPNL/KittyFresh/assets/112867115/9fc6eb9a-21a0-4ebf-8ae8-529acbad8688)
 
-6. Webhooks will now ask you to give a name for the event.
+
+5. Webhooks will now ask you to give a name for the event.
 As an example, i choose: IoT_Motion_Sensor
 Note: There can't be any blank spaces between the words. You must only use letters, numbers and underscores.
 
-7. If you choose an event name of your choice (step 5), click on **Create trigger**.
-img
+6. If you choose an event name of your choice (step 5), click on **Create trigger**.
+![07](https://github.com/AnoukPNL/KittyFresh/assets/112867115/31130caf-86e3-4ee2-9c37-fe602e4d0a88)
 
-8. If correct, you will see this screen.
-img
+7. If correct, you will see this screen.
 Press here on the **Then That add** button. 
+![08](https://github.com/AnoukPNL/KittyFresh/assets/112867115/a75ac279-47bd-42af-9574-9e46510703e3)
 
-9. Search in the searchbar for **notifications**.
+8. Search in the searchbar for **notifications**.
 If you found it, you can click on the icon (it's the blue icon).
-img
+![09](https://github.com/AnoukPNL/KittyFresh/assets/112867115/5df778ab-5335-4e51-8489-fdbfc255b450)
 Note: You must have the app on your phone installed and logged in, for the notifications to work.
 
-10. From the trigger options that notifications suggests. Choose **Send a notification from the IFTTT app**.
-img
+9. From the trigger options that notifications suggests. Choose **Send a notification from the IFTTT app**.
+![10](https://github.com/AnoukPNL/KittyFresh/assets/112867115/fd4060ee-b288-4727-96e0-afff66f4bf77)
 
-11. Now notifications will ask you to write a message, that you will see when you get a notification.
+
+10. Now notifications will ask you to write a message, that you will see when you get a notification.
 For example, I choose the message: Motion Detected.
+![11](https://github.com/AnoukPNL/KittyFresh/assets/112867115/7429fe0d-2661-46fe-837f-4179b61976ae)
+
+
+11. Now you will see a **Continue** button on the bottom. Click on it.
 img
 
-12. Now you will see a **Continue** button on the bottom. Click on it.
+12. It will give you a dubble check. If it is correct, click on **Finish**.
 img
 
-13. It will give you a dubble check. If it is correct, click on **Finish**.
-img
-
-14. Congrats! You have now created an applet succesfully!
+13. Congrats! You have now created an applet succesfully!
 img
 
 ## Secure the HTTP GET request URL
