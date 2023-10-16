@@ -163,6 +163,11 @@ Green is in _GND_ and _GND_. <br>
 ## Uploading and testing
 1. Upload the code.
 
+2. You may get this code error:
+img
+This is for if forgot to put the API link, which you have gotten earlier from IFTTT, to put in your code. Like this:
+img
+Go to Errors 2 for the whole trying process.
 
 
 ## Errors
@@ -174,7 +179,8 @@ Yellow is in _D5_ and _Echo_.<br>
 Green is in _GND_ and _GND_. <br>
 img - img
 
-2. 
+2. I tried to put the link like how it stands in the IFTTT, in the code, but I got the same error about de API and WiFi.
+The change in Trigger Events from IFTTT website doesn't make any difference.
 
 ## Sources
 * https://randomnerdtutorials.com/esp8266-nodemcu-hc-sr04-ultrasonic-arduino/
