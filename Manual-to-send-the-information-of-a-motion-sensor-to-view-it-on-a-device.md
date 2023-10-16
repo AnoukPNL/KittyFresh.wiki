@@ -67,6 +67,35 @@ img
 img
 
 ## Secure the HTTP GET request URL
+### Step 1: Webhooks
+1. Go to you profile icon and click in the dropdown on **My services**.
+img
+
+2. Scroll to the bottom and click on **Webhooks**.
+img
+
+3. If correct you will see this screen.
+img
+Click on the **Documentation** button.
+img
+
+4. You will now see a screen displayin your key and trigger. 
+Note: Your key is secret! Don't share this with anyone!
+img
+Change the {event} in the event name you created in step 2, number 6.
+In my case it was: IoT_Motion_Sensor <br>
+Change the {event} of the second part: To trigger an Event wuth 3 JSON values.
+img 
+
+5. Click on the **Test it** button under the text, to check whether your applet is working.
+img - img
+
+## Uploading and testing
+### Code
+1. Copy this code
+
+
+
 
 
 ## Errors
