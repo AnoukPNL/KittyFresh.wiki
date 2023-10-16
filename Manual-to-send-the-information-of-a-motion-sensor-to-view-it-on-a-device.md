@@ -183,7 +183,7 @@ Yellow is in _D5_ and _Echo_.<br>
 Green is in _GND_ and _GND_. <br>
 img - img
 
-2. I got this error:
+2. I got this error:<br>
 ![e2](https://github.com/AnoukPNL/KittyFresh/assets/112867115/dbf5e375-ecfb-4e77-aebf-2d4630755e06)<br>
 I tried to put the link like how it stands in the IFTTT, in the code, but I got the same error about de API and WiFi.
 The change in Trigger Events from IFTTT website doesn't make any difference.
