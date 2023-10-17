@@ -14,7 +14,7 @@ After reading this manual, you will know how to measure movements using a motion
 5. Wi-Fi (2.4ghz)
 
 ## Let's get started!
-### Make an IFTTT Applet Creation
+### 1. Make an IFTTT Applet Creation
 #### Step 1: Download IFTTT
 Make an account on IFTTT, go to this link: https://ifttt.com/
 Download the app as well (IFTTT).
@@ -70,7 +70,7 @@ For example, I choose the message: Motion Detected.
 ![14](https://github.com/AnoukPNL/KittyFresh/assets/112867115/67320eb4-1811-4c76-81db-b326dd7162d0)
 
 
-### Secure the HTTP GET request URL
+### 2. Secure the HTTP GET request URL
 #### Step 1: Webhooks
 1. Go to you profile icon and click in the dropdown on **My services**.
 ![15](https://github.com/AnoukPNL/KittyFresh/assets/112867115/78dd4407-14ec-424d-bc64-52d45f98a1fc)
@@ -95,8 +95,8 @@ Change the {event} of the second part: To trigger an Event with 3 JSON values.
 ![20](https://github.com/AnoukPNL/KittyFresh/assets/112867115/d4c28f9d-9eb1-4cab-956f-2d8190535cdc)
 
 
-### Preparing and connecting
-#### Code
+### 3. Preparing and connecting
+#### Step 1: Code
 1. Copy this code.
 
 ```
@@ -154,7 +154,7 @@ void loop()
 
 2. Change your WiFi ssid and WiFi password.
 
-#### Connect the sensor
+#### Step 2: Connect the sensor
 1. Plug your ESP8266 board in your computer or laptop.
 
 2. Select the correct port: /dev/cu.SLAB_USBtoUART
@@ -166,7 +166,7 @@ Orange is in _D6_ and _Trig_.<br>
 Yellow is in _D5_ and _Echo_.<br>
 Green is in _GND_ and _GND_. <br>
 
-### Uploading and testing
+### 4. Uploading and testing
 1. Upload the code.
 
 2. You may get this code error:
