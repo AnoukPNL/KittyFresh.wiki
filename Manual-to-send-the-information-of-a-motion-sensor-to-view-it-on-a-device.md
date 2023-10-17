@@ -178,7 +178,7 @@ Go to Errors 2 for the whole trying process.
 
 
 ## Errors
-1. The first error I aquired, is not a code error, but it is in equipment. When I started connecting the motion sensor to the ESP8266 board, I found out that the red, yellow, black wires I had, did not fit in the sensor. After googling a bit, I passed this website: https://randomnerdtutorials.com/esp8266-nodemcu-hc-sr04-ultrasonic-arduino/
+1. The first error I acquired, is not a code error, but it is in equipment. When I started connecting the motion sensor to the ESP8266 board, I found out that the red, yellow, black wires I had, did not fit in the sensor. After googling a bit, I passed this website: https://randomnerdtutorials.com/esp8266-nodemcu-hc-sr04-ultrasonic-arduino/
 Here I found out that it doesn't matter which colors you have, as long as the color you plug in for the each side, is the same as the other side. So for how I did it:<br>
 Red is in _Vin_ and _VCC_.<br>
 Orange is in _D6_ and _Trig_.<br>
