@@ -205,7 +205,7 @@ For this I tried searching up a library, which didn't help since I couldn't find
 At this point i'm starting to get lost, so I tried to change the naming of this and write it like this: 'WiFiClient'.
 Which got me another kind of error:<br>
 ![Scherm­afbeelding 2023-10-17 om 15 48 23](https://github.com/AnoukPNL/KittyFresh/assets/112867115/3ea49ee7-870e-4cee-8f09-b3cefe9f951a)<br>
-When I searched up some other hopefully useful solutions. I got across someone on YouTube reactions telling: 
+When I searched up some other hopefully useful solutions. I got across someone on YouTube reactions telling: <br>
 <img width="428" alt="Scherm­afbeelding 2023-10-17 om 15 58 00" src="https://github.com/AnoukPNL/KittyFresh/assets/112867115/a591058d-3e0a-4bf6-97f8-5996cdcae9e2"><br>
 Which got me to change my PIR = 4; to PIR = 0;.
 
