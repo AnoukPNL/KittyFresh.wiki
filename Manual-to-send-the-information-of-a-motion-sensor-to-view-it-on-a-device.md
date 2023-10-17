@@ -225,6 +225,7 @@ By making in line 46 wifiClient to WiFiClient, it changes the error from scope n
 ![e2 expression](https://github.com/AnoukPNL/KittyFresh/assets/112867115/1bca0bc0-29e1-46b0-bc2f-007965656e39)<br>
 If I remove the comma, it does ask for a token in general. <br>
 ![e2 token](https://github.com/AnoukPNL/KittyFresh/assets/112867115/12f43660-7548-42cb-a7fe-44ef3c50275d)<br>
+For this I searched on Google on the libraries where I thought the (#include) code could be in. 
 
 However this means, that now the Arduino has found the libraries and code that it needs to work. The only problem is a expected primary-expression before the , .
 
@@ -239,3 +240,9 @@ However this means, that now the Arduino has found the libraries and code that i
 * https://www.youtube.com/watch?v=duoTV5rM7Zc&ab_channel=DIYUSTHAD
 * https://github.com/esp8266/Arduino/issues/5137
 * https://forum.arduino.cc/t/esp8266-compilation-error/381202/9
+* https://stackoverflow.com/questions/52810452/why-is-my-functioning-giving-me-a-expected-primary-expression-before-token
+* https://www.includehelp.com/c-programs/expected-bracket-before-semicolon-token-error-in-c.aspx#:~:text=How%20to%20fix%3F,semicolon%20after%20the%20%23define%20statement.
+* https://forum.arduino.cc/t/expected-primary-expression-before-int/552675/3
+* https://github.com/esp8266/Arduino/blob/master/libraries/ESP8266HTTPClient/src/ESP8266HTTPClient.h
+* 
+
