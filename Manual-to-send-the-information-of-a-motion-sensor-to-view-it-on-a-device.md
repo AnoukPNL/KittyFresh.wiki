@@ -39,7 +39,7 @@ And press on connect.
 
 5. Webhooks will now ask you to give a name for the event.
 As an example, I choose: IoT_Motion_Sensor
-Note: There can't be any blank spaces between the words. You must only use letters, numbers and underscores.
+Note: There can't be any blank spaces between the words. You must only use letters, numbers, and underscores.
 
 6. If you choose an event name of your choice (step 5), click on **Create trigger**.
 ![07](https://github.com/AnoukPNL/KittyFresh/assets/112867115/31130caf-86e3-4ee2-9c37-fe602e4d0a88)
