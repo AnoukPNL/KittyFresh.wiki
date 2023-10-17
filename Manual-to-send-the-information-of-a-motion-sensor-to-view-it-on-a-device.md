@@ -221,6 +221,14 @@ Making it look like this:<br>
 However this made things not work better, I got another error.
 ![Scherm­afbeelding 2023-10-17 om 16 11 38](https://github.com/AnoukPNL/KittyFresh/assets/112867115/3fe815fa-413d-466c-bb41-611178da597d)<br>
 
+By making in line 46 wifiClient to WiFiClient, it changes the error from scope not found to primary expression before token. <br>
+![e2 expression](https://github.com/AnoukPNL/KittyFresh/assets/112867115/1bca0bc0-29e1-46b0-bc2f-007965656e39)<br>
+If I remove the comma, it does ask for a token in general. <br>
+![e2 token](https://github.com/AnoukPNL/KittyFresh/assets/112867115/12f43660-7548-42cb-a7fe-44ef3c50275d)<br>
+
+However this means, that now the Arduino has found the libraries and code that it needs to work. The only problem is a expected primary-expression before the , .
+
+
 
 
 
