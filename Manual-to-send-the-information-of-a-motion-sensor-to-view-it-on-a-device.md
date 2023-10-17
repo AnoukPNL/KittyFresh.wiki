@@ -268,11 +268,11 @@ I tried to put the link like how it stands in the IFTTT, in the code, but I got 
 The change in Trigger Events from IFTTT website doesn't makes any difference.
 I found out after some googling and asking friends, that I was supposed to put the link one line down.<br>
 ![e2 1](https://github.com/AnoukPNL/KittyFresh/assets/112867115/30c78b9a-b59c-40e8-b9f2-f9821a1b7703)<br>
-However when I uploaded, I got this error.
-![e2 2](https://github.com/AnoukPNL/KittyFresh/assets/112867115/ce0a6d2e-e5c1-4fce-a6c4-de13ceb8d878)
+However when I uploaded, I got this error. <br>
+![e2 2](https://github.com/AnoukPNL/KittyFresh/assets/112867115/ce0a6d2e-e5c1-4fce-a6c4-de13ceb8d878)<br>
 I looked in the reactions of this site: <br> https://diyusthad.com/2020/05/iot-motion-sensor-nodemcu-esp8266-pir.html
 There was a guy telling how you can fix the errors, like this:
-<img width="471" alt="Scherm­afbeelding 2023-10-17 om 15 43 25" src="https://github.com/AnoukPNL/KittyFresh/assets/112867115/d37518f9-a8aa-443f-9869-a219f6e65279">
+<img width="471" alt="Scherm­afbeelding 2023-10-17 om 15 43 25" src="https://github.com/AnoukPNL/KittyFresh/assets/112867115/d37518f9-a8aa-443f-9869-a219f6e65279"> <br>
 However, I got more errors from this, (for some reason the screens I took from the errors disappeared.)
 For this I tried searching up a library, which didn't help since I couldn't find a good one. I tried switching between small letters and capital letters. I tried switching around with these " " things. But nothing seemed to work.
 
@@ -285,14 +285,14 @@ Which got me to change my PIR = 4; to PIR = 0;.
 
 After downloading 2 libraries, that I thought would help the code with excisting. (I searched the first 2 lines up in the library, 'ESP8266WiFi' and 'ESP8266HTTPClient').<br>
 ![Scherm­afbeelding 2023-10-17 om 16 02 22](https://github.com/AnoukPNL/KittyFresh/assets/112867115/157b33d2-ade7-4aa0-be20-91b807e9d4af)<br>
-![Scherm­afbeelding 2023-10-17 om 16 02 45](https://github.com/AnoukPNL/KittyFresh/assets/112867115/cc3b4829-e309-4792-983a-e94df92bc116)
+![Scherm­afbeelding 2023-10-17 om 16 02 45](https://github.com/AnoukPNL/KittyFresh/assets/112867115/cc3b4829-e309-4792-983a-e94df92bc116)<br>
 I got this error:<br>
 ![Scherm­afbeelding 2023-10-17 om 16 10 08](https://github.com/AnoukPNL/KittyFresh/assets/112867115/982ba5b1-f4c0-4232-854a-b51089d1b7ed)<br>
-Here I deleted the 2 words in front of the URL, he seemed to have problems with. 
+Here I deleted the 2 words in front of the URL, he seemed to have problems with. <br>
 ![Scherm­afbeelding 2023-10-17 om 16 10 47](https://github.com/AnoukPNL/KittyFresh/assets/112867115/962d6ecc-92bb-4033-9bef-97ddb290fdef)<br>
 Making it look like this:<br>
 ![Scherm­afbeelding 2023-10-17 om 16 11 14](https://github.com/AnoukPNL/KittyFresh/assets/112867115/bf16c811-2104-4d50-8973-2736b7879986)<br>
-However this made things not work better, I got another error.
+However this made things not work better, I got another error. <br>
 ![Scherm­afbeelding 2023-10-17 om 16 11 38](https://github.com/AnoukPNL/KittyFresh/assets/112867115/3fe815fa-413d-466c-bb41-611178da597d)<br>
 
 ### Error 3: Expected primary-expression before ',' token.
