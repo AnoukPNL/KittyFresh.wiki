@@ -207,8 +207,8 @@ When I searched up some other hopefully useful solutions. I got across someone o
 Which got me to change my PIR = 4; to PIR = 0;.
 
 After downloading 2 libraries, that I thought would help the code with excisting. (I searched the first 2 lines up in the library, 'ESP8266WiFi' and 'ESP8266HTTPClient').
-![Scherm­afbeelding 2023-10-17 om 16 02 45](https://github.com/AnoukPNL/KittyFresh/assets/112867115/65c2c27d-4f06-4842-8d43-58cd6f3e9a18)
-![Scherm­afbeelding 2023-10-17 om 16 02 22](https://github.com/AnoukPNL/KittyFresh/assets/112867115/fcf41e68-79eb-425b-a815-f02537d1260a)
+![Scherm­afbeelding 2023-10-17 om 16 02 22](https://github.com/AnoukPNL/KittyFresh/assets/112867115/157b33d2-ade7-4aa0-be20-91b807e9d4af)
+![Scherm­afbeelding 2023-10-17 om 16 02 45](https://github.com/AnoukPNL/KittyFresh/assets/112867115/cc3b4829-e309-4792-983a-e94df92bc116)
 I got this error:
 ![Scherm­afbeelding 2023-10-17 om 16 10 08](https://github.com/AnoukPNL/KittyFresh/assets/112867115/982ba5b1-f4c0-4232-854a-b51089d1b7ed)
 Here I deleted the 2 words in front of the URL, he seemed to have problems with. 
