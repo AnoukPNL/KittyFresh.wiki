@@ -169,12 +169,81 @@ Green is in _GND_ and _GND_. <br>
 ### 4. Uploading and testing
 1. Upload the code.
 
-2. You may get this code error:
+2. WiFiClient URL and API errors
+You may get this code error:
 ![e2](https://github.com/AnoukPNL/KittyFresh/assets/112867115/04725da5-0cf4-4cae-b2ca-698571ad54c9)<br>
-This is for if forgot to put the API link, which you have gotten earlier from IFTTT, to put in your code. Like this:
-(Here I will publish the screen, on how to fix the error.)
+This is for if forgot to put the API link, which you have gotten earlier from IFTTT, to put in your code. Like this:<br>
+![e2 include](https://github.com/AnoukPNL/KittyFresh/assets/112867115/3e37145d-bf60-457b-a905-c383ae3255eb)<br>
+![e2 code 2](https://github.com/AnoukPNL/KittyFresh/assets/112867115/57db7e89-bccf-4774-ab0a-3ad4fbd455ee)
 
-Go to Errors 2 for the whole trying process.
+(Go to Errors 2 for the whole trying process.)
+
+After the whole error 2 proces the code may have changed a bit. So underneath is the code we work further with. Since in this code the WiFi URL / API has been found. 
+
+```
+#include <ESP8266WiFi.h>
+#include <ESP8266HTTPClient.h>
+// WiFiClient wifiClient;
+
+const char* ssid = "Peebz"; //Your WiFI ssid
+const char* password = "PebesA01!"; //Your WiFi password
+boolean PIRstate ; //variable to store PIR state
+boolean lastPIRstate = HIGH;
+int PIR = 0; //PIR connected to GPIO 4, NodeMCU pin D2
+ 
+void setup () {
+ 
+  WiFi.begin(ssid, password);
+  Serial.begin(9600);
+ 
+  while (WiFi.status() != WL_CONNECTED)
+  {
+    delay(1000);
+  }
+ 
+ // Pinmode = What the sensor sees
+  pinMode(PIR, INPUT); //digitalWrite(PIR, LOW);
+ 
+  pinMode(LED_BUILTIN, OUTPUT);
+ 
+  delay(30000);
+ 
+}
+ 
+void loop()
+{
+ 
+  PIRstate = digitalRead(PIR);  //HIGH when motion detected, else LOW
+ 
+  if (PIRstate != lastPIRstate)  //Checking if there is any motion
+  {
+    Serial.println("Motion Detected");
+    digitalWrite(LED_BUILTIN, LOW);
+    delay(100);
+    digitalWrite(LED_BUILTIN, HIGH);
+    if (WiFi.status() == WL_CONNECTED)  //Check WiFi connection status
+    {
+      HTTPClient http;  //Declare an object of class HTTPClient
+ 
+      http.begin(WiFiClient, "https://maker.ifttt.com/trigger/IoT_Motion_Sensor/with/key/bJc7GrNm_vDfD1HZnJue-C");  //Specify request destination - 
+      http.GET();   //Send the request
+      http.end();   //Close connection
+ 
+    }
+    lastPIRstate = PIRstate;
+  }
+}
+```
+
+3. Download 2 libraries.
+With the code above, we fixed most of the problems between the WiFiCLient URL and API, however in case it doesn't give the ... error, you will need to download these 2 libraries.
+![Scherm­afbeelding 2023-10-17 om 16 02 22](https://github.com/AnoukPNL/KittyFresh/assets/112867115/157b33d2-ade7-4aa0-be20-91b807e9d4af)<br> And <br>
+![Scherm­afbeelding 2023-10-17 om 16 02 45](https://github.com/AnoukPNL/KittyFresh/assets/112867115/cc3b4829-e309-4792-983a-e94df92bc116) <br>
+These 2 libraries make sure you can use the code the code start with, the include parts.
+
+
+4. Error: Primary-expression before ',' token
+In this step, I will hopefully show you how to fix this error. 
 
 
 ## Errors
@@ -221,13 +290,15 @@ Making it look like this:<br>
 However this made things not work better, I got another error.
 ![Scherm­afbeelding 2023-10-17 om 16 11 38](https://github.com/AnoukPNL/KittyFresh/assets/112867115/3fe815fa-413d-466c-bb41-611178da597d)<br>
 
-By making in line 46 wifiClient to WiFiClient, it changes the error from scope not found to primary expression before token. <br>
+3. By making in line 46 wifiClient to WiFiClient, it changes the error from scope not found to primary expression before token. <br>
 ![e2 expression](https://github.com/AnoukPNL/KittyFresh/assets/112867115/1bca0bc0-29e1-46b0-bc2f-007965656e39)<br>
 If I remove the comma, it does ask for a token in general. <br>
 ![e2 token](https://github.com/AnoukPNL/KittyFresh/assets/112867115/12f43660-7548-42cb-a7fe-44ef3c50275d)<br>
 For this I searched on Google on the libraries where I thought the (#include) code could be in. 
 
 However this means, that now the Arduino has found the libraries and code that it needs to work. The only problem is a expected primary-expression before the , .
+
+
 
 
 
