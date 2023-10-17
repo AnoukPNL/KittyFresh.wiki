@@ -305,7 +305,7 @@ void loop()
 }
 ```
 
-### Uploading and testing, but with the sensor!
+### 5. Uploading and testing, but with the sensor!
 #### Step 1: Values
 Since the code is finally syntax error free, we need to fix the values. Because if you try it now, the sensor won't make a notification to send to your phone. It doesn't see the values when he needs to react.
 
