@@ -167,9 +167,11 @@ Yellow is in _D5_ and _Echo_.<br>
 Green is in _GND_ and _GND_. <br>
 
 ### 4. Uploading and testing
-1. Upload the code.
+#### Step 1: Upload the code.
+Press in the upload button in your Arduino IDE. The button next to the check and between the board you have selected.<br>
+![upload](https://github.com/AnoukPNL/KittyFresh/assets/112867115/3e085fc0-1aca-4609-b290-ab2cb175c6ff) <br>
 
-2. WiFiClient URL and API errors
+#### Step 2: WiFiClient URL and API errors
 You may get this code error:
 ![e2](https://github.com/AnoukPNL/KittyFresh/assets/112867115/04725da5-0cf4-4cae-b2ca-698571ad54c9)<br>
 This is for if forgot to put the API link, which you have gotten earlier from IFTTT, to put in your code. Like this:<br>
@@ -235,15 +237,16 @@ void loop()
 }
 ```
 
-3. Download 2 libraries.
+#### Step 3: Download 2 libraries.
 With the code above, we fixed most of the problems between the WiFiCLient URL and API, however in case it doesn't give the ... error, you will need to download these 2 libraries.
 ![Scherm­afbeelding 2023-10-17 om 16 02 22](https://github.com/AnoukPNL/KittyFresh/assets/112867115/157b33d2-ade7-4aa0-be20-91b807e9d4af)<br> And <br>
 ![Scherm­afbeelding 2023-10-17 om 16 02 45](https://github.com/AnoukPNL/KittyFresh/assets/112867115/cc3b4829-e309-4792-983a-e94df92bc116) <br>
 These 2 libraries make sure you can use the code the code start with, the include parts.
 
 
-4. Error: Primary-expression before ',' token
+#### Step 4: Error: Primary-expression before ',' token
 In this step, I will hopefully show you how to fix this error. 
+(For the whole proces you can look by errors in error 3.)
 
 
 ## Errors
@@ -318,5 +321,5 @@ However this means, that now the Arduino has found the libraries and code that i
 * https://www.includehelp.com/c-programs/expected-bracket-before-semicolon-token-error-in-c.aspx#:~:text=How%20to%20fix%3F,semicolon%20after%20the%20%23define%20statement.
 * https://forum.arduino.cc/t/expected-primary-expression-before-int/552675/3
 * https://github.com/esp8266/Arduino/blob/master/libraries/ESP8266HTTPClient/src/ESP8266HTTPClient.h
-* 
+
 
