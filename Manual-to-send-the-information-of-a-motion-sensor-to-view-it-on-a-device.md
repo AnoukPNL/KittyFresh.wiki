@@ -181,7 +181,9 @@ Red is in _Vin_ and _VCC_.<br>
 Orange is in _D6_ and _Trig_.<br>
 Yellow is in _D5_ and _Echo_.<br>
 Green is in _GND_ and _GND_. <br>
-img - img
+![e1 1](https://github.com/AnoukPNL/KittyFresh/assets/112867115/e63172aa-6840-4939-bc93-023ddfb6c8a1)
+![e1 2](https://github.com/AnoukPNL/KittyFresh/assets/112867115/d5024f8b-88d1-4019-9c6f-3ef3b899b474)
+
 
 2. I got this error:<br>
 ![e2](https://github.com/AnoukPNL/KittyFresh/assets/112867115/dbf5e375-ecfb-4e77-aebf-2d4630755e06)<br>
@@ -224,3 +226,5 @@ However this made things not work better, I got another error.
 * https://diyusthad.com/2020/05/iot-motion-sensor-nodemcu-esp8266-pir.html
 * https://techatronic.com/pir-sensor-working-with-nodemcu-nodemcu-tutorial/#:~:text=esp8266%20motion%20sensor%20Circuit%20Diagram,-Connection%20diagram&text=Connect%20three%20jumper%20wires%20to,1%20pin%20of%20the%20nodemcu.
 * https://www.youtube.com/watch?v=duoTV5rM7Zc&ab_channel=DIYUSTHAD
+* https://github.com/esp8266/Arduino/issues/5137
+* https://forum.arduino.cc/t/esp8266-compilation-error/381202/9
