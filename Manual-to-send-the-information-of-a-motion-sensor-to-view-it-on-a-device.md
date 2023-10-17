@@ -250,6 +250,7 @@ In this step, I will hopefully show you how to fix this error.
 I will shortly brief what was wrong with the code to behave like this. In the start, line 3, there was a function commented. Which is why the line 45 (HTTP:begin) couldn't work since it was trying to get by the function that was turned off. 
 
 #### Hereby I present you the code which is syntax error free!
+Copy and paste these code to your Arduino IDE. With this code we will make values for the sensor, trying to make it work.
 ```
 #include <ESP8266WiFi.h>
 #include <ESP8266HTTPClient.h>
