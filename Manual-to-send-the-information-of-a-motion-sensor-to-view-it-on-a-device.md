@@ -247,6 +247,67 @@ These 2 libraries make sure you can use the code the code start with, the includ
 #### Step 4: Error: Primary-expression before ',' token
 In this step, I will hopefully show you how to fix this error. 
 (For the whole proces you can look by errors in error 3.)
+I will shortly brief what was wrong with the code to behave like this. In the start, line 3, there was a function commented. Which is why the line 45 (HTTP:begin) couldn't work since it was trying to get by the function that was turned off. 
+
+#### Hereby I present you the code which is syntax error free!
+```
+#include <ESP8266WiFi.h>
+#include <ESP8266HTTPClient.h>
+WiFiClient wifiClient;
+
+const char* ssid = "Peebz"; //Your WiFI ssid
+const char* password = "PebesA01!"; //Your WiFi password
+boolean PIRstate ; //variable to store PIR state
+boolean lastPIRstate = HIGH;
+int PIR = 0; //PIR connected to GPIO 4, NodeMCU pin D2
+ 
+void setup () {
+ 
+  WiFi.begin(ssid, password);
+  Serial.begin(9600);
+ 
+  while (WiFi.status() != WL_CONNECTED)
+  {
+    delay(1000);
+  }
+ 
+ // Pinmode = wat hij ziet qua sensor
+  pinMode(PIR, INPUT); //digitalWrite(PIR, LOW);
+ 
+  pinMode(LED_BUILTIN, OUTPUT);
+ 
+  delay(30000);
+ 
+}
+ 
+void loop()
+{
+ 
+  PIRstate = digitalRead(PIR);  //HIGH when motion detected, else LOW
+ 
+  if (PIRstate != lastPIRstate)  //Checking if there is any motion
+  {
+    Serial.println("Motion Detected");
+    digitalWrite(LED_BUILTIN, LOW);
+    delay(100);
+    digitalWrite(LED_BUILTIN, HIGH);
+    if (WiFi.status() == WL_CONNECTED)  //Check WiFi connection status
+    {
+      HTTPClient http;  //Declare an object of class HTTPClient
+ 
+      http.begin(wifiClient, "https://maker.ifttt.com/trigger/IoT_Motion_Sensor/with/key/bJc7GrNm_vDfD1HZnJue-C");  //Specify request destination - 
+      http.GET();   //Send the request
+      http.end();   //Close connection
+ 
+    }
+    lastPIRstate = PIRstate;
+  }
+}
+```
+
+### Uploading and testing, but with the sensor!
+#### Step 1: Values
+Since the code is finally syntax error free, we need to fix the values. Because if you try it now, the sensor won't make a notification to send to your phone. It doesn't see the values when he needs to react.
 
 
 ## Errors
@@ -259,7 +320,6 @@ Yellow is in _D5_ and _Echo_.<br>
 Green is in _GND_ and _GND_. <br>
 ![e1 1](https://github.com/AnoukPNL/KittyFresh/assets/112867115/e63172aa-6840-4939-bc93-023ddfb6c8a1)
 ![e1 2](https://github.com/AnoukPNL/KittyFresh/assets/112867115/d5024f8b-88d1-4019-9c6f-3ef3b899b474)
-
 
 ### Error 2: WiFiClient URL and API
 I got this error:<br>
@@ -304,8 +364,14 @@ For this I searched on Google on the libraries where I thought the (#include) co
 
 However this means, that now the Arduino has found the libraries and code that it needs to work. The only problem is a expected primary-expression before the , .
 
-
-
+For this error, I asked a friend of mine to look with me. He told me I should fix the 45th line, since the function I had, wasn't acting like a function. I forgot to put the () after it. However that didn't quite work. So we went back to where the #includes are. I had a function of the WiFiClient commented, so I uncommented that one, to make it work. However when I did that i got this error: <br>
+![e3 1 ](https://github.com/AnoukPNL/KittyFresh/assets/112867115/37975be2-f92d-4235-9d93-eade9b197a0c) <br>
+Here we looked back on the first manual I followed. I found out that somewhere in the process, I changed the name, making it an none excisting function.
+So for that I changed it back and got the following error: <br>
+![e3 2](https://github.com/AnoukPNL/KittyFresh/assets/112867115/5cfd9dc8-3083-438b-872c-5022e887bcde) <br>
+However with doing it like this, I acted like the function didn't excisted. So I removed the (), and uploaded once again. <br>
+![e3 3 uploaded](https://github.com/AnoukPNL/KittyFresh/assets/112867115/4a574edb-0c18-4264-a5de-1f45a5eeb0e2) <br>
+The code uploaded successfully! The code is now syntax error free!
 
 
 
