@@ -5,8 +5,10 @@ After reading this manual, you will know how to measure movements using a motion
 
 ## Which equiment will you need?
 1. Arduino IDE
-2. ESP8266 board
-3. Motion sensor (HC-SR04)
+2. ESP8266 board <br>
+![esp8266](https://github.com/AnoukPNL/KittyFresh/assets/112867115/38c86561-11b4-486e-9b51-b44a160b9130) <br>
+3. Motion sensor (HC-SR04)<br>
+![motion_sensor](https://github.com/AnoukPNL/KittyFresh/assets/112867115/37ab3dc7-7543-47be-a6b7-54a1e1ede8f1)<br>
 4. IFTTT Applet Creation
 (this will show the information that your motion sensor makes)
 5. WiFi (2.4ghz)
