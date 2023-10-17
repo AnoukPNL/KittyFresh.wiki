@@ -1,9 +1,9 @@
 # Send the information of the motion sensor to view it on a device
 
-## What will you will be able to do with this manual?
+## What will you be able to do with this manual?
 After reading this manual, you will know how to measure movements using a motion sensor and send them to a device.
 
-## Which equiment will you need?
+## Which equipment will you need?
 1. Arduino IDE
 2. ESP8266 board <br>
 ![esp8266](https://github.com/AnoukPNL/KittyFresh/assets/112867115/38c86561-11b4-486e-9b51-b44a160b9130) <br>
@@ -11,13 +11,13 @@ After reading this manual, you will know how to measure movements using a motion
 ![motion_sensor](https://github.com/AnoukPNL/KittyFresh/assets/112867115/37ab3dc7-7543-47be-a6b7-54a1e1ede8f1)<br>
 4. IFTTT Applet Creation
 (this will show the information that your motion sensor makes)
-5. WiFi (2.4ghz)
+5. Wi-Fi (2.4ghz)
 
 ## Let's get started!
 ### Make an IFTTT Applet Creation
 #### Step 1: Download IFTTT
 Make an account on IFTTT, go to this link: https://ifttt.com/
-Download as well the app of IFTTT.
+Download the app as well (IFTTT).
 ![01](https://github.com/AnoukPNL/KittyFresh/assets/112867115/c79269e9-605e-4f0a-81cc-edf918affaa7)
 
 #### Step 2: Create the IFTTT
@@ -28,7 +28,7 @@ Download as well the app of IFTTT.
 2. If correct you see this screen, here you click first on the **If This add** button.
 ![03](https://github.com/AnoukPNL/KittyFresh/assets/112867115/abb7a2bd-a273-4ed3-931b-c11de93fbff4)
 
-3. Now you search in the searchbar for **webhooks**. If you found it, you can click on the icon.
+3. Now you search in the search bar for **webhooks**. If you found it, you can click on the icon.
 ![04](https://github.com/AnoukPNL/KittyFresh/assets/112867115/0f758047-858e-404e-bb28-f3f54f56d99b)
 
 4. From the trigger options that webhooks suggests. Choose **Receive a web request**.
@@ -38,7 +38,7 @@ And press on connect.
 
 
 5. Webhooks will now ask you to give a name for the event.
-As an example, i choose: IoT_Motion_Sensor
+As an example, I choose: IoT_Motion_Sensor
 Note: There can't be any blank spaces between the words. You must only use letters, numbers and underscores.
 
 6. If you choose an event name of your choice (step 5), click on **Create trigger**.
@@ -48,12 +48,12 @@ Note: There can't be any blank spaces between the words. You must only use lette
 Press here on the **Then That add** button. 
 ![08](https://github.com/AnoukPNL/KittyFresh/assets/112867115/a75ac279-47bd-42af-9574-9e46510703e3)
 
-8. Search in the searchbar for **notifications**.
+8. Search in the search bar for **notifications**.
 If you found it, you can click on the icon (it's the blue icon).
 ![09](https://github.com/AnoukPNL/KittyFresh/assets/112867115/5df778ab-5335-4e51-8489-fdbfc255b450)
 Note: You must have the app on your phone installed and logged in, for the notifications to work.
 
-9. From the trigger options that notifications suggests. Choose **Send a notification from the IFTTT app**.
+9. From the trigger options that notifications suggest. Choose **Send a notification from the IFTTT app**.
 ![10](https://github.com/AnoukPNL/KittyFresh/assets/112867115/fd4060ee-b288-4727-96e0-afff66f4bf77)
 
 10. Now notifications will ask you to write a message, that you will see when you get a notification.
@@ -66,7 +66,7 @@ For example, I choose the message: Motion Detected.
 12. It will give you a dubble check. If it is correct, click on **Finish**.
 ![13](https://github.com/AnoukPNL/KittyFresh/assets/112867115/efc1b748-1633-4c26-8877-6a7db20fda0d)
 
-13. Congrats! You have now created an applet succesfully!
+13. Congrats! You have now created an applet successfully!
 ![14](https://github.com/AnoukPNL/KittyFresh/assets/112867115/67320eb4-1811-4c76-81db-b326dd7162d0)
 
 
@@ -82,12 +82,12 @@ For example, I choose the message: Motion Detected.
 ![17](https://github.com/AnoukPNL/KittyFresh/assets/112867115/2718febc-d0ee-4758-803d-1e9925fb2239)
 
 
-4. You will now see a screen displayin your key and trigger. 
+4. You will now see a screen displaying your key and trigger. 
 Note: Your key is secret! Don't share this with anyone!
 ![18](https://github.com/AnoukPNL/KittyFresh/assets/112867115/9cbe1bc9-aadc-419a-a62d-97a86f68af8a)
 Change the {event} in the event name you created in step 2, number 6.
 In my case it was: IoT_Motion_Sensor <br>
-Change the {event} of the second part: To trigger an Event wuth 3 JSON values.
+Change the {event} of the second part: To trigger an Event with 3 JSON values.
 ![19](https://github.com/AnoukPNL/KittyFresh/assets/112867115/df16ca10-c8bc-41c7-a70b-c77822df868e)
 
 
@@ -97,7 +97,7 @@ Change the {event} of the second part: To trigger an Event wuth 3 JSON values.
 
 ### Preparing and connecting
 #### Code
-1. Copy this code
+1. Copy this code.
 
 ```
 #include <ESP8266WiFi.h>
@@ -172,12 +172,13 @@ Green is in _GND_ and _GND_. <br>
 2. You may get this code error:
 ![e2](https://github.com/AnoukPNL/KittyFresh/assets/112867115/04725da5-0cf4-4cae-b2ca-698571ad54c9)<br>
 This is for if forgot to put the API link, which you have gotten earlier from IFTTT, to put in your code. Like this:
-img
+(Here I will publish the screen, on how to fix the error.)
+
 Go to Errors 2 for the whole trying process.
 
 
 ## Errors
-1. The first error i aquired, is not a code error, but it is in equipment. When i started connecting the motion sensor to the ESP8266 board, I found out that the red, yellow, black wires I had, did not fit in the sensor. After googling a bit, I passed this website: https://randomnerdtutorials.com/esp8266-nodemcu-hc-sr04-ultrasonic-arduino/
+1. The first error I aquired, is not a code error, but it is in equipment. When I started connecting the motion sensor to the ESP8266 board, I found out that the red, yellow, black wires I had, did not fit in the sensor. After googling a bit, I passed this website: https://randomnerdtutorials.com/esp8266-nodemcu-hc-sr04-ultrasonic-arduino/
 Here I found out that it doesn't matter which colors you have, as long as the color you plug in for the each side, is the same as the other side. So for how I did it:<br>
 Red is in _Vin_ and _VCC_.<br>
 Orange is in _D6_ and _Trig_.<br>
@@ -190,18 +191,18 @@ Green is in _GND_ and _GND_. <br>
 2. I got this error:<br>
 ![e2](https://github.com/AnoukPNL/KittyFresh/assets/112867115/dbf5e375-ecfb-4e77-aebf-2d4630755e06)<br>
 I tried to put the link like how it stands in the IFTTT, in the code, but I got the same error about de API and WiFi.
-The change in Trigger Events from IFTTT website doesn't make any difference.
-I found out after some googling and asking friends, that I was supossed to put the link one line down.<br>
+The change in Trigger Events from IFTTT website doesn't makes any difference.
+I found out after some googling and asking friends, that I was supposed to put the link one line down.<br>
 ![e2 1](https://github.com/AnoukPNL/KittyFresh/assets/112867115/30c78b9a-b59c-40e8-b9f2-f9821a1b7703)<br>
 However when I uploaded, I got this error.
 ![e2 2](https://github.com/AnoukPNL/KittyFresh/assets/112867115/ce0a6d2e-e5c1-4fce-a6c4-de13ceb8d878)
 I looked in the reactions of this site: <br> https://diyusthad.com/2020/05/iot-motion-sensor-nodemcu-esp8266-pir.html
 There was a guy telling how you can fix the errors, like this:
 <img width="471" alt="Scherm­afbeelding 2023-10-17 om 15 43 25" src="https://github.com/AnoukPNL/KittyFresh/assets/112867115/d37518f9-a8aa-443f-9869-a219f6e65279">
-However I got more errors from this, (for some reason the screens I took from the errors disappeared.)
+However, I got more errors from this, (for some reason the screens I took from the errors disappeared.)
 For this I tried searching up a library, which didn't help since I couldn't find a good one. I tried switching between small letters and capital letters. I tried switching around with these " " things. But nothing seemed to work.
 
-At this point im starting to get lost, so I tried to change the namings of this and write it like this: 'WiFiClient'.
+At this point i'm starting to get lost, so I tried to change the naming of this and write it like this: 'WiFiClient'.
 Which got me another kind of error:<br>
 ![Scherm­afbeelding 2023-10-17 om 15 48 23](https://github.com/AnoukPNL/KittyFresh/assets/112867115/3ea49ee7-870e-4cee-8f09-b3cefe9f951a)<br>
 When I searched up some other hopefully useful solutions. I got across someone on YouTube reactions telling: 
