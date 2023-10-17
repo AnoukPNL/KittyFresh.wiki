@@ -247,7 +247,8 @@ In this step, I will hopefully show you how to fix this error.
 
 
 ## Errors
-1. The first error I acquired, is not a code error, but it is in equipment. When I started connecting the motion sensor to the ESP8266 board, I found out that the red, yellow, black wires I had, did not fit in the sensor. After googling a bit, I passed this website: https://randomnerdtutorials.com/esp8266-nodemcu-hc-sr04-ultrasonic-arduino/
+### Error 1: Sensor wire problem
+The first error I acquired, is not a code error, but it is in equipment. When I started connecting the motion sensor to the ESP8266 board, I found out that the red, yellow, black wires I had, did not fit in the sensor. After googling a bit, I passed this website: https://randomnerdtutorials.com/esp8266-nodemcu-hc-sr04-ultrasonic-arduino/
 Here I found out that it doesn't matter which colors you have, as long as the color you plug in for the each side, is the same as the other side. So for how I did it:<br>
 Red is in _Vin_ and _VCC_.<br>
 Orange is in _D6_ and _Trig_.<br>
@@ -257,7 +258,8 @@ Green is in _GND_ and _GND_. <br>
 ![e1 2](https://github.com/AnoukPNL/KittyFresh/assets/112867115/d5024f8b-88d1-4019-9c6f-3ef3b899b474)
 
 
-2. I got this error:<br>
+### Error 2: WiFiClient URL and API
+I got this error:<br>
 ![e2](https://github.com/AnoukPNL/KittyFresh/assets/112867115/dbf5e375-ecfb-4e77-aebf-2d4630755e06)<br>
 I tried to put the link like how it stands in the IFTTT, in the code, but I got the same error about de API and WiFi.
 The change in Trigger Events from IFTTT website doesn't makes any difference.
@@ -290,7 +292,8 @@ Making it look like this:<br>
 However this made things not work better, I got another error.
 ![Scherm­afbeelding 2023-10-17 om 16 11 38](https://github.com/AnoukPNL/KittyFresh/assets/112867115/3fe815fa-413d-466c-bb41-611178da597d)<br>
 
-3. By making in line 46 wifiClient to WiFiClient, it changes the error from scope not found to primary expression before token. <br>
+### Error 3: Expected primary-expression before ',' token.
+By making in line 46 wifiClient to WiFiClient, it changes the error from scope not found to primary expression before token. <br>
 ![e2 expression](https://github.com/AnoukPNL/KittyFresh/assets/112867115/1bca0bc0-29e1-46b0-bc2f-007965656e39)<br>
 If I remove the comma, it does ask for a token in general. <br>
 ![e2 token](https://github.com/AnoukPNL/KittyFresh/assets/112867115/12f43660-7548-42cb-a7fe-44ef3c50275d)<br>
