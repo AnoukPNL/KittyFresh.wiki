@@ -306,9 +306,11 @@ void loop()
 }
 ```
 
-### 5. Uploading and testing, but with the sensor!
+### 5. Uploading and testing 2.0
 #### Step 1: Values
-Since the code is finally syntax error free, we need to fix the values. Because if you try it now, the sensor won't make a notification to send to your phone. It doesn't see the values when he needs to react.
+Even though the code states that the sensor should be able to measure the values itself, with pinMODE and PIRstate. He doesn't do this. I did some googling and nothing came up as to what the problem could be. I tried to link site values with the IFTTT, but there was no difference in the outcome.
+
+The only thing I can think about is that the sensor I have is currently no longer working. This is because I also received wires that did not match my ESP8266 board.
 
 
 ## Errors
@@ -374,7 +376,10 @@ However with doing it like this, I acted like the function didn't excisted. So I
 ![e3 3 uploaded](https://github.com/AnoukPNL/KittyFresh/assets/112867115/4a574edb-0c18-4264-a5de-1f45a5eeb0e2) <br>
 The code uploaded successfully! The code is now syntax error free!
 
+### Error 4: Values
+Even though the code states that the sensor should be able to measure the values itself, with pinMODE and PIRstate. He doesn't do this. I did some googling and nothing came up as to what the problem could be. I tried to link site values with the IFTTT, but there was no difference in the outcome.
 
+The only thing I can think about is that the sensor I have is currently no longer working. This is because I also received wires that did not match my ESP8266 board.
 
 
 ## Sources
