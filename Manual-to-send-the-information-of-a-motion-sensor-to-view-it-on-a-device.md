@@ -394,5 +394,8 @@ I know I haven't shown an error, but I don't get errors at this point anymore. T
 * https://www.includehelp.com/c-programs/expected-bracket-before-semicolon-token-error-in-c.aspx#:~:text=How%20to%20fix%3F,semicolon%20after%20the%20%23define%20statement.
 * https://forum.arduino.cc/t/expected-primary-expression-before-int/552675/3
 * https://github.com/esp8266/Arduino/blob/master/libraries/ESP8266HTTPClient/src/ESP8266HTTPClient.h
-
+* https://help.ifttt.com/hc/en-us/articles/115010230347
+* https://community.home-assistant.io/t/sending-sensor-value-to-ifttt-fails/146921
+* https://stackoverflow.com/questions/45505838/how-to-pass-data-to-ifttt-webhook
+* https://www.oreilly.com/library/view/arduino-cookbook/9781449399368/ch04.html#:~:text=Open%20the%20Serial%20Monitor%20by,see%20the%20blink%20rate%20change.
 
