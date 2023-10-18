@@ -381,6 +381,7 @@ Even though the code states that the sensor should be able to measure the values
 
 The only thing I can think about is that the sensor I have is currently no longer working. This is because I also received wires that did not match my ESP8266 board.
 
+I know I haven't shown an error, but I don't get errors at this point anymore. The uploading is completed. However it just doesn't work.
 
 ## Sources
 * https://randomnerdtutorials.com/esp8266-nodemcu-hc-sr04-ultrasonic-arduino/
